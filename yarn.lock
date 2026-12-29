@@ -1847,13 +1847,13 @@
   resolved "https://registry.npmjs.org/@pkgjs/parseargs/-/parseargs-0.11.0.tgz"
   integrity sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==
 
-"@provartesting/provardx-plugins-automation@1.2.2":
-  version "1.2.2"
-  resolved "https://registry.yarnpkg.com/@provartesting/provardx-plugins-automation/-/provardx-plugins-automation-1.2.2.tgz#db3c83a6449ea5d3dd0bb68fd72db77fd67ee1ee"
-  integrity sha512-HXCn85ZPXNDa4tUQYGUVpGjZNQPhbgBBiJ9P4NyTnpD0t2HZ+RbZlQUcmCw0P+HV9wxxHVJZNdT21xV6ICTbhA==
+"@provartesting/provardx-plugins-automation@1.2.3":
+  version "1.2.3"
+  resolved "https://registry.yarnpkg.com/@provartesting/provardx-plugins-automation/-/provardx-plugins-automation-1.2.3.tgz#1df20eaee472c568d687408725389da4dfa60dfa"
+  integrity sha512-okL8ccR5ns5Wdcsbye+fzOay0tkowe6aKeK5UQKbG6K8sk3liONamKAa3ToT3V1f43KwKbdYklmFd7a8c32I0A==
   dependencies:
     "@oclif/core" "^3.27.0"
-    "@provartesting/provardx-plugins-utils" "1.3.3"
+    "@provartesting/provardx-plugins-utils" "1.3.4"
     "@salesforce/core" "^7.2.0"
     "@salesforce/sf-plugins-core" "^9.1.1"
     axios "^1.13.5"
@@ -1879,6 +1879,18 @@
   version "1.3.3"
   resolved "https://registry.yarnpkg.com/@provartesting/provardx-plugins-utils/-/provardx-plugins-utils-1.3.3.tgz#66b904c4edd70b10cabfb98e24d61ff2a18f18dc"
   integrity sha512-+R4rWTy/aHJhykwev6iUCTOhW1hnkt1M/zOAk16SGdrOU9BWUBWTIU1jTLdLJeOTv8yGSoWrAfeTScSbwTL2mw==
+  dependencies:
+    "@oclif/core" "^3.27.0"
+    "@salesforce/core" "^7.2.0"
+    "@salesforce/sf-plugins-core" "^9.1.1"
+    cli-ux "^6.0.9"
+    jsonschema "^1.4.1"
+    node-stream-zip "^1.15.0"
+
+"@provartesting/provardx-plugins-utils@1.3.4":
+  version "1.3.4"
+  resolved "https://registry.yarnpkg.com/@provartesting/provardx-plugins-utils/-/provardx-plugins-utils-1.3.4.tgz#507c337acadefce24275137dbfebdf2d9128c3fd"
+  integrity sha512-mpJdxmr4b7M4BvhFa1kDYcmiEWQYZ67r2ih+Yf7OWiy6OZvA8NM/SgW8esccbIbHYFXLjwPIV1fpu6/OU9z6Lg==
   dependencies:
     "@oclif/core" "^3.27.0"
     "@salesforce/core" "^7.2.0"
